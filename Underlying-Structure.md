@@ -5,7 +5,7 @@ JSxCAD operates on [shape](https://github.com/jsxcad/JSxCAD/blob/master/api/v1/S
 Shape
     lazyGeometry: 
         geometry:
-            assembly, solid, paths, or points:
+            assembly, solid, Z0Surface, paths, or points:
 ```
 
 More information on each of these components:
@@ -28,15 +28,15 @@ An Assembly is an array of other geometries.
 
 #### Solid
 
-Solid is an array of vectors of 3 points in xyz which make up an space. Each set of three points makes up a polygon in the surface of the shape. A solid has volume.
+Solid is an array of arrays of vectors of 3 points in xyz which make up an space. Each set of three points makes up a polygon in the surface of the shape. A solid has volume. 
 
 #### Paths
 
-Paths is an array of vectors of three points which define a path through 3D space. A path has a direction based on the order of the points.
+Paths is an array of arrays of vectors of three points which define paths through 3D space. A path has a direction based on the order of the points.
 
 #### Z0Surface
 
-A Z0Surface is an array of vectors of three points on a plane which define a path enclosing a surface. The inside of the surface is defined as the area enclosed to the left of the path.
+A Z0Surface is an array of vectors of three points on a plane which define a path enclosing a surface. The inside of the surface is defined as the area enclosed to the left of the path. A surface can be defined by multiple co-planar non-intersecting paths to create a surface with holes.
 
 #### Points
 
