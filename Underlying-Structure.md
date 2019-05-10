@@ -10,11 +10,11 @@ Shape
 
 More information on each of these components:
 
-### Shape
+# Shape
 
 A shape is the user api level wrapper for geometry which is exposed through the api. Shape provides some high level functions such as translate or scale. Built in shape primitives like cube or sphere return an instance of shape.
 
-### Lazy Geometry
+## Lazy Geometry
 
 A lazyGeometry is a lower level wrapper for geometry. It provides its own methods for how to work and transform the geometry such as .intersection, .union, .transform.
 
@@ -22,27 +22,29 @@ A lazyGeometry is a lower level wrapper for geometry. It provides its own method
 
 Geometry serves as a container for Assembly, Solid, Paths, Z0Surface. Geometry also provides functions to convert to other geometry types such as toDisjointGeometry, toGeometry, toPaths, toSolid, toZ0Surface.
 
-### Assembly
+#### Assembly
 
 An Assembly is an array of other geometries.
 
-### Solid
+#### Solid
 
 Solid is an array of vectors of 3 points in xyz which make up an space. Each set of three points makes up a polygon in the surface of the shape. A solid has volume.
 
-### Paths
+#### Paths
 
 Paths is an array of vectors of three points which define a path through 3D space. A path has a direction based on the order of the points.
 
-### Z0Surface
+#### Z0Surface
 
 A Z0Surface is an array of vectors of three points on a plane which define a path enclosing a surface. The inside of the surface is defined as the area enclosed to the left of the path.
 
-### Points
+#### Points
 
 Points is an array of vectors of 3 points in xyz which simply define points in 3D space.
 
 Because each of these representations is an array of vectors of length 3 it is easy to convert from one to another using built in functions like toPoints()
+
+# Other Notes on Geometry
 
 ### disjointGeometry 
 
