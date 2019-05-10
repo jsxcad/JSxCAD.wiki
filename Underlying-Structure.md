@@ -22,29 +22,33 @@ A lazyGeometry is a lower level wrapper for geometry. It provides its own method
 
 Geometry serves as a container for Assembly, Solid, Paths, Z0Surface. Geometry also provides functions to convert to other geometry types such as toDisjointGeometry, toGeometry, toPaths, toSolid, toZ0Surface.
 
-#### Assembly
-
-An Assembly is an array of other geometries.
-
-#### Solid
-
-Solid is an array of arrays of vectors of 3 points in xyz which make up an space. Each set of three points makes up a polygon in the surface of the shape. A solid has volume. 
-
-#### Paths
-
-Paths is an array of arrays of vectors of three points which define paths through 3D space. A path has a direction based on the order of the points.
-
-#### Z0Surface
-
-A Z0Surface is an array of vectors of three points on a plane which define a path enclosing a surface. The inside of the surface is defined as the area enclosed to the left of the path. A surface can be defined by multiple co-planar non-intersecting paths to create a surface with holes.
-
 #### Points
 
 Points is an array of vectors of 3 points in xyz which simply define points in 3D space.
 
-Because each of these representations is an array of vectors of length 3 it is easy to convert from one to another using built in functions like toPoints()
+#### Paths
+
+Paths is an array of path vectors which are arrays of vectors of length three defining a path through 3D space. A path has a direction based on the order of the points.
+
+#### Z0Surface
+
+A Z0Surface is an array of paths on a plane. The inside of the surface is defined as the area enclosed to the left of each path. A surface can be defined by multiple co-planar non-intersecting paths to create a surface with holes.
+
+#### Solid
+
+Solid is an array of surfaces enclosing a space. A solid is enclosed meaning it has volume.
+
+#### Assembly
+
+An Assembly is an array of other geometries of the above types
 
 # Other Notes on Geometry
+
+### Converting between types
+
+It is possible to convert between types using the provided functions assuming the data allow it.
+
+(Here there should be an example showing the process of converting from one to the next to the next, probably starting with a cube and working backwards)
 
 ### disjointGeometry 
 
