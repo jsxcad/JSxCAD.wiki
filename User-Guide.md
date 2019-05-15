@@ -1,6 +1,4 @@
-# User Guide
-
-JSxCAD provides the following methods in addition to all the ordinary javascript methods.
+### JSxCAD provides the following methods in addition to all the ordinary javascript methods.
 
 For each of these examples assume that we have available to use a cube of size 10 which is centered, and a cylinder of radius 5, height 10 which is translated 8 units in the x direction.
 
