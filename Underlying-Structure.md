@@ -53,3 +53,9 @@ You can retrieve the geometry from a shape using the provided functions like toP
 ### disjointGeometry 
 
 You can convert a geometry to a disjointGeometry with the .toDisjointGeometry function. disjointGeometry is geometry with the overlapping parts removed to form an empty shell. Not that this performs a conversion and is resource intensive.
+
+# Packages 
+
+The internal structure of jsxcad is grouped into packages. Each package can import and access the features of the levels below it, but not above it.
+
+![packages](https://github.com/jsxcad/JSxCAD/blob/master/doc/wiki/Underlying-Structure/packages.svg)
