@@ -8,15 +8,17 @@ Shape
             assembly, solid, Z0Surface, paths, or points:
 ```
 
+![geometry](https://github.com/jsxcad/JSxCAD/blob/master/doc/wiki/Underlying-Structure/geometry.svg)
+
 More information on each of these components:
 
 # Shape
 
-A shape is the user api level wrapper for geometry which is exposed through the api. Shape provides some high level functions such as translate or scale. Built in shape primitives like cube or sphere return an instance of shape.
+A shape is the user api level wrapper for geometry which is exposed through the api. Shape provides some high level functions such as translate and scale. Built in shape primitives like cube or sphere return an instance of shape.
 
 ## Lazy Geometry
 
-A lazyGeometry is a lower level wrapper for geometry. It provides its own methods for how to work and transform the geometry such as .intersection, .union, .transform.
+A lazyGeometry is a lower level wrapper for geometry. It provides its own methods for how to work with and transform the geometry such as .intersection, .union, .transform.
 
 ### Geometry
 
@@ -28,7 +30,7 @@ Points is an array of vectors of 3 points in xyz which simply define points in 3
 
 #### Paths
 
-Paths is an array of path vectors which are arrays of vectors of length three defining a path through 3D space. A path has a direction based on the order of the points.
+Paths is an array of path vectors. Each path is an array of points in 3D space. A path has a direction based on the order of the points.
 
 #### Z0Surface
 
@@ -36,20 +38,18 @@ A Z0Surface is an array of paths on a plane. The inside of the surface is define
 
 #### Solid
 
-Solid is an array of surfaces enclosing a space. A solid is enclosed meaning it has volume.
+Solid is an array of surfaces enclosing a space. A solid is enclosed meaning it has volume (ie a sphere would be a solid, but a shape with a hole in it like a fish bowl would not be a solid).
 
 #### Assembly
 
-An Assembly is an array of other geometries of the above types
+An Assembly is an array of other geometries of the above types.
 
 # Other Notes on Geometry
 
-### Converting between types
+### Interacting with Geometry
 
-It is possible to convert between types using the provided functions assuming the data allow it.
-
-(Here there should be an example showing the process of converting from one to the next to the next, probably starting with a cube and working backwards)
+You can retrieve the geometry from a shape using the provided functions like toPaths, toPoints...etc. Not that these functions will not convert between geometry types, just retrieve the geometry which is already in place so if you call toPaths on a solid without a paths geometry defined you will get nothing back.
 
 ### disjointGeometry 
 
-You can convert a geometry to a disjointGeometry with the .toDisjointGeometry function. disjointGeometry is geometry with the overlapping parts removed to form an empty shell.
+You can convert a geometry to a disjointGeometry with the .toDisjointGeometry function. disjointGeometry is geometry with the overlapping parts removed to form an empty shell. Not that this performs a conversion and is resource intensive.
