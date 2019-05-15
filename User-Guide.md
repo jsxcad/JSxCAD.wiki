@@ -48,7 +48,7 @@ const aCircle = circle({r: 5})
 ##  crossSection
 Cross section takes a cross section of the given shapes at the point where they intersect the xy plane.
 ```
-
+const crossSection = assembled.crossSection();
 ```
 
 {picture of cross sections}
@@ -61,7 +61,7 @@ Cross section takes a cross section of the given shapes at the point where they 
 Create a new cube.
 ```
 const aCube = cube({ size: 10, center: true });
-``
+```
 
 {picture of cube}
 
