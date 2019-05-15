@@ -58,23 +58,46 @@ Cross section takes a cross section of the given shapes at the point where they 
 **Oh I guess we do export cos?**
 
 ##  cube
+Create a new cube.
+```
+const aCube = cube({ size: 10, center: true });
+``
 
+{picture of cube}
 
 ##  cylinder
+Create a new cylinder.
+```
+const aCylinder = cylinder({ r: 5, h: 10, center: true })
+```
 
+{picture of cylinder}
 
 ##  difference
-
+The difference function subtracts one shape from another. Note that the order of the operators is important here as it determines which shape is subtracted and which remains.
+```
+const theDifference = difference(aCube, aCylinder);
+```
+{picture}
 
 ##  extrude
-
-
+Extrude takes a 2D shape and extrudes it to be a 3D shape. Here we extrude a circle to form a cylinder.
+```
+circle({ r: 2 }).extrude({ height: 10 });
+```
+{picture}
 ##  hull
-
-
+The hull functions wraps any number of shapes into a single part as if it had been shrink wrapped. Note that here the cube has been moved forwards and to the left to make the effect more pronounced.
+```
+const aHull = hull(aCube.translate([-5, -5, 0]), aCylinder);
+```
+{picture}
 ##  intersection
-
-
+The intersection function returns the part of the shapes which intersect.
+```
+const anIntersection = intersection(aCube, aCylinder);
+```
+{picture}
 ##  loadFont
 
 
