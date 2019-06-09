@@ -28,10 +28,19 @@ const beams = assemble(
       .as('beam', 'reference beam'),
   beam.right().translate(width / - 2, depth - 30));
   
+const stuff = assemble(cube(50).rotateZ(12)
+                         .material('metal').color('orange'),
+                       cylinder(10, 60)
+                         .material('glass').color('green')
+                         .translate(80));
+  
 const shelves = assemble(
   shelf.translate(0, 0, height / 6)
        .as('shelf', 'reference shelf'),
-  shelf.translate(0, 0, -height / 6));
+  stuff.material('metal')
+       .translate(0, 100)
+       .as('stuff')
+       .above(shelf.translate(0, 0, -height / 6)));
   
 const design = assemble(
   cube(width + 20, depth + 20, height + 20)
