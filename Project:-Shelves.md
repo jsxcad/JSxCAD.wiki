@@ -40,7 +40,7 @@ const beams = assemble(
 Put some stuff on a shelf to see how it looks.
 ```
 const stuff = assemble(cube(50).rotateZ(12)
-                         .material('metal').color('orange'),
+                         .material('metal').color('red'),
                        cylinder(10, 60)
                          .material('glass').color('green')
                          .translate(80));
@@ -67,8 +67,10 @@ const design = assemble(
 
 ```
 Generate a pdf for laser cutting the beams.
+
+Note the use of fuse() to merge the beam elements into a single solid for outlining.
 ```
-design.keep('reference beam').rotateX(90).center().section().outline()
+design.keep('reference beam').rotateX(90).center().fuse().section().outline()
       .writePdf('beam.pdf');
 
 ```
