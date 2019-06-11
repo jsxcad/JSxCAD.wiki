@@ -1,6 +1,6 @@
 This builds a replacement track-point for an X1 Carbon notebook.
 
-[Open Project](https://jsxcad.js.org/preAlpha/#example-trackpoint@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-TrackPoint.md)
+[Open #trackpoint](https://jsxcad.js.org/preAlpha/#trackpoint@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-TrackPoint.md)
 
 ```
 assemble(
