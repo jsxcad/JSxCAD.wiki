@@ -1,4 +1,4 @@
-[Open #battery-holder](https://jsxcad.js.org/preAlpha@battery-holder@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Battery-Holder.md)
+[Open #battery-holder](https://jsxcad.js.org/preAlpha/#battery-holder@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Battery-Holder.md)
 ```
 const battery = () => {
   const diameter = 18.5;
