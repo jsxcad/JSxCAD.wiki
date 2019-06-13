@@ -81,6 +81,15 @@ design.keep('reference shelf').center().section().outline()
 
 ```
 And return the full assembly to see how it should fit together.
+
+This view can be downloaded as view only html page.
 ```
-return design;
+design.center()
+      .writeThreejsPage({
+          path: 'shelves.html',
+          view: {
+            position: [0, -1200, 0],
+            target: [0, 0, 0]
+          }
+        });
 ```
