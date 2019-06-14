@@ -31,6 +31,8 @@ assemble(mold.keep('exterior'),
   
 mold.keep('interior')
   .scale(0.5)
+  .rotateY(180)
+  .above()
   .writeStl('interior.stl');
   
 return mold;
