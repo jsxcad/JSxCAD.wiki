@@ -1,3 +1,4 @@
+[Open #pot-mold](https://jsxcad.js.org/preAlpha#pot-mold@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Pot-Mold.md)
 ```
 const exterior = hull(circle(50),
                       circle(70).translate(0, 0, 100));
