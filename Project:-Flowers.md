@@ -1,3 +1,4 @@
+[Open #flowers](https://jsxcad.js.org/preAlpha#flowers@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Flowers.md)
 ```
 const pick = (shape, n) => {
   const color = ['red', 'blue', 'green'][Math.floor(Math.random() * 3)];
