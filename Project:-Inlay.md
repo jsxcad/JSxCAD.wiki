@@ -1,4 +1,4 @@
-[Open #inlay](https://jsxcad.js.org/preAlpha#inlay-text@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Inlay.md)
+[Open #inlay-text](https://jsxcad.js.org/preAlpha#inlay-text@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Inlay.md)
 ```
 const greatVibes =
   await readFont(
