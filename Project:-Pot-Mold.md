@@ -8,9 +8,34 @@ const pot = hull(circle(40).translate(0, 0, 15),
 
 const interior = chainHull(circle(15),
                            circle(15).translate(0, 0, 25),
-                           circle(30).translate(0, 0, 30),
-                           circle(50).translate(0, 0, 100));
+                           circle(20).translate(0, 0, 30),
+                           circle(40).translate(0, 0, 100));
+const cutWidth = 8;                          
+const [left, b] = interior.cut(planeX(cutWidth));
+const [middle, right] = b.cut(planeX(-cutWidth));
 
+const [middleLeft, middleB] = middle.cut(planeY(cutWidth));
+const [middleMiddle, middleRight] = middleB.cut(planeY(-cutWidth));
+
+const grip =
+  assemble(torus({ radius: 20,
+                   thickness: 10,
+                   sides: 4,
+                   rotation: 45 }),
+           torus({ radius: 25,
+                   thickness: 10,
+                   sides: 4,
+                   rotation: 45 })
+             .scale([1, 1, 0.5])
+             .translate(0, 0, 10));
+const interiorPieces =
+  assemble(left.as('left'),
+           right.as('right'),
+           middleLeft.as('middle left'),
+           middleRight.as('middle right'),
+           middleMiddle.as('center'),
+           grip.translate(0, 0, 97).as('grip'));
+           
 const mold = assemble(exterior.as('exterior'),
                       torus({ radius: 62,
                               thickness: 5,
@@ -19,7 +44,7 @@ const mold = assemble(exterior.as('exterior'),
                         .translate(0, 0, 50)
                         .as('groove'),
                       pot.as('pot'),
-                      interior.as('interior'));
+                      interiorPieces);
 
 assemble(mold.keep('exterior'),
          square(160, 160)
@@ -29,11 +54,12 @@ assemble(mold.keep('exterior'),
   .scale(0.5)
   .writeStl('exterior_half.stl');
   
-mold.keep('interior')
-  .scale(0.5)
-  .rotateY(180)
-  .above()
-  .writeStl('interior.stl');
-  
+interiorPieces.keep('left').scale(0.5).writeStl('interiorLeft.stl');
+interiorPieces.keep('right').scale(0.5).writeStl('interiorRight.stl');
+interiorPieces.keep('middle right').scale(0.5).writeStl('interiorMiddleLeft.stl');
+interiorPieces.keep('middle left').scale(0.5).writeStl('interiorMiddleRight.stl');
+interiorPieces.keep('center').scale(0.5).writeStl('interiorCenter.stl');
+interiorPieces.keep('grip').scale(0.5).writeStl('interiorGripg.stl');
+
 return mold;
 ```
