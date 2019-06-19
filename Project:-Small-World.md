@@ -1,3 +1,4 @@
+[Open #small-world](https://jsxcad.js.org/preAlpha/#small-world@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Small-World.md)
 ```
 const tree = assemble()
                .above(minkowski(cube(), sphere())
