@@ -1,5 +1,21 @@
 [Open #pot-mold](https://jsxcad.js.org/preAlpha#pot-mold@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Pot-Mold.md)
 ```
+const dice = (shape, level = 1) => {
+  if (level < 1) {
+    return shape;
+  }
+  const [x, y, z] = shape.measureCenter();
+  const a = assemble(...shape.cut(planeX(x)));
+  const b = assemble(...a.cut(planeY(y)));
+  const c = assemble(...b.cut(planeZ(z)));
+  if (level > 1) {
+    return assemble(...c.toComponents()
+                        .map(shape => shape.op(dice, level - 1)));
+  } else {
+    return c;
+  }
+}
+
 const exterior = hull(circle(50),
                       circle(70).translate(0, 0, 100));
 
@@ -36,7 +52,7 @@ const interiorPieces =
            middleMiddle.as('center'),
            grip.translate(0, 0, 97).as('grip'));
            
-const mold = assemble(exterior.as('exterior'),
+const mold = assemble(exterior.op(dice).as('exterior').withWireframe(),
                       torus({ radius: 62,
                               thickness: 5,
                               sides: 4,
@@ -46,6 +62,7 @@ const mold = assemble(exterior.as('exterior'),
                       pot.as('pot'),
                       interiorPieces);
 
+if (false) {
 assemble(mold.keep('exterior'),
          square(160, 160)
            .left()
@@ -53,13 +70,14 @@ assemble(mold.keep('exterior'),
            .drop())
   .scale(0.5)
   .writeStl('exterior_half.stl');
-  
+
 interiorPieces.keep('left').scale(0.5).writeStl('interiorLeft.stl');
 interiorPieces.keep('right').scale(0.5).writeStl('interiorRight.stl');
 interiorPieces.keep('middle right').scale(0.5).writeStl('interiorMiddleLeft.stl');
 interiorPieces.keep('middle left').scale(0.5).writeStl('interiorMiddleRight.stl');
 interiorPieces.keep('center').scale(0.5).writeStl('interiorCenter.stl');
 interiorPieces.keep('grip').scale(0.5).writeStl('interiorGripg.stl');
+}
 
 return mold;
 ```
