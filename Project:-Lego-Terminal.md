@@ -1,3 +1,4 @@
+[Open #lego-terminal](https://jsxcad.js.org/preAlpha#lego-terminal@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Lego-Terminal.md)
 ```
 const block = ({ studWidth = 1, studLength = 2, plateHeight = 3 } = {}) => {
   const height = plateHeight * 3.2;
