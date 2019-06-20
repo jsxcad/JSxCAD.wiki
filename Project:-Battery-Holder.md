@@ -14,7 +14,7 @@ const bracket = () => {
     lego.studSheet({ width: 8, length: 32, height: 3.2 })
           .translate(0, 0, 3.2 * 7 / 2),
     lego.socketSheet({ width: 8, length: 32, height: 3.2 })
-          .drop('void').translate(0, 0, -3.2 * 7 / 2));
+          .translate(0, 0, -3.2 * 7 / 2));
 }
 
 const assembly = assemble(
