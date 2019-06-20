@@ -1,3 +1,4 @@
+[Open #fillet-pot](https://jsxcad.js.org/preAlpha/#fillet-pot@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Fillet-Pot.md)
 ```
 const tool = hull(point(0).translate(0, 0, -5),
                   square(10).translate(0, 0, 1));
