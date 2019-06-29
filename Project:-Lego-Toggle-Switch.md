@@ -1,3 +1,4 @@
+[Open #lego-toggle-switch](https://jsxcad.js.org/preAlpha/#lego-toggle-switch@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Lego-Toggle-Switch.md)
 ```
 const block = ({ studWidth = 1, studLength = 2, plateHeight = 3, doLego = true, doWire = true } = {}) => {
   const height = plateHeight * 3.2;
