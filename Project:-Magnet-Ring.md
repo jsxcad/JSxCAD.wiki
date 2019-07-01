@@ -1,3 +1,4 @@
+[Open #magnet-ring](https://jsxcad.js.org/preAlpha/#magnet-ring@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Magnet-Ring.md)
 ```
 const ring = ({ radius }) =>
   assemble(torus({ radius, thickness: 1.5, segments: 12, sides: 12 }),
