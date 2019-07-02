@@ -1,3 +1,4 @@
+[Open #demo-bsp](https://jsxcad.js.org/preAlpha/#demo-bsp@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Demo:-BSP.md)
 ```
 const aInsideBflipped = [[[[1,1,1],[1,1,-0.5],[1,-0.5,-0.5],[1,-0.5,1]]],[[[-0.5,1,1],[-0.5,1,-0.5],[1,1,-0.5],[1,1,1]]],[[[1,1,1],[1,-0.5,1],[-0.5,-0.5,1],[-0.5,1,1]]]];
 
