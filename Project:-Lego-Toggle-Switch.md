@@ -42,14 +42,14 @@ const block = ({ studWidth = 1, studLength = 2, plateHeight = 3, doLego = true, 
 }
 
 
-assemble(cube(16 + 0.2, 16 - 0.2, 3.2).below(),
+assemble(Cube(16 + 0.2, 16 - 0.2, 3.2).below(),
          block({ doWire: true, doLego: true })
            .scale([-1, 1, 1])
-           .translate(12, 0, -3.2 * 3),
+           .move(12, 0, -3.2 * 3),
          block({ doWire: true, doLego: true })
            .rotateZ(0)
-           .translate(-12, 0, -3.2 * 3),
-         cube(3, 16, 6 - 1.6).below().translate(0, 0, -3.2),
-         cube(7.2, 7.2, 6.2).below().drop())
+           .move(-12, 0, -3.2 * 3),
+         Cube(3, 16, 6 - 1.6).below().move(0, 0, -3.2),
+         Cube(7.2, 7.2, 6.2).below().drop())
   .drop('wire');
 ```
