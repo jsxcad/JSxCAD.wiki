@@ -1,4 +1,4 @@
-[Open #battery-holder](https://jsxcad.js.org/preAlpha/#threaded-rod@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Threaded-Rod.md)
+[Open #threaded-rod](https://jsxcad.js.org/preAlpha/#threaded-rod@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Threaded-Rod.md)
 ```
 const Thread = ({ radius = 1, height = 1, threadHeight = 1, sides = 16 } = {}) => {
   const X = 0;
