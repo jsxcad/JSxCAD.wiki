@@ -18,12 +18,18 @@ const Thread = ({ radius = 1, height = 1, threadHeight = 1, sides = 16 } = {}) =
            .center();
 }
 
-const ThreadedRod = ({ radius = 1, height = 1, threadHeight = 1, sides = 16 } = {}) =>
-  assemble(
-    Thread({ radius, height, threadHeight, sides }),
-    Cylinder({ radius, height, sides }));
+const ThreadedRod = ({ radius = 1, height = 1, threadHeight = 1, sides = 16, play = 0 } = {}) => {
+  if (play !== 0) {
+    return assemble(ThreadedRod({ radius, height, threadHeight, sides }).drop(),
+                    ThreadedRod({ radius: radius - play, height, threadHeight, sides }));
+  } else {
+    return assemble(Thread({ radius, height, threadHeight, sides }),
+                    Cylinder({ radius, height, sides }));
+  }
+}
 
 assemble(
-  Cube(20).as('cube'),
-  ThreadedRod({ radius: 5, height: 20, sides: 32 }).as('rod'));
+    Cube(20).as('cube'),
+    ThreadedRod({ radius: 5, height: 20, sides: 32 }).as('rod'))
+  .withWireframe();
 ```
