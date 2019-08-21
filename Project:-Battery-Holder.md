@@ -16,15 +16,15 @@ const Bracket = () =>
         .move(0, 0, -3.2 * 7 / 2));
 
 const assembly = assemble(
-  Bracket()
-    .move(-72 / 2)
-    .as('end'),
-  Bracket()
-    .move(72 / 2)
-    .as('start'),
-  Bracket()
-    .as('middle'),
-  Battery());
+    Bracket()
+      .move(-72 / 2)
+      .as('end'),
+    Bracket()
+      .move(72 / 2)
+      .as('start'),
+    Bracket()
+      .as('middle'),
+    Battery());
 
 await assembly
         .keep('middle')
@@ -33,20 +33,21 @@ await assembly
         .center()
         .writeStl('bracket.stl');
         
-await assemble(
-    intersection(Cube(4, 32, 32),
-                 Battery()),
-    Cube(4, 4, 2)
-      .move(0, 0, -2)
-      .drop(),
-    Cube(4, 4, 2)
-      .move(0, 0, 2)
-      .drop(),
-    Cylinder(0.5, 4)
-      .rotateY(90)
-      .drop())
-  .material('paper')
-  .color('beige')
-  .rotateY(90)
-  .writeStl('plug.stl');
+await
+  assemble(
+      intersection(Cube(4, 32, 32),
+                   Battery()),
+      Cube(4, 4, 2)
+        .move(0, 0, -2)
+        .drop(),
+      Cube(4, 4, 2)
+        .move(0, 0, 2)
+        .drop(),
+      Cylinder(0.5, 4)
+        .rotateY(90)
+        .drop())
+    .material('paper')
+    .color('beige')
+    .rotateY(90)
+    .writeStl('plug.stl');
 ```
