@@ -8,13 +8,13 @@ const design =
     assemble(
         Cube(20, 10, 2)
           .below()
-          .color('azure')
+          .material('wood')
           .as('cube'),
         GreatVibes({}, "Hello")
           .extrude(1)
           .center()
           .below()
-          .color('blue')
+          .material('sheet-metal')
           .as('inlay'));
 
 return design;
