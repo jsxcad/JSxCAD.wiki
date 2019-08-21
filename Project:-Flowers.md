@@ -2,27 +2,37 @@
 ```
 const pick = (shape, n) => {
   const color = ['red', 'blue', 'green'][Math.floor(Math.random() * 3)];
-  return shape.as(color).color(color);
+  return shape
+           .as(color)
+           .color(color);
 }
 
-const petal = hull(circle(5).translate(20),
-                   circle(2).translate(10));
+const Petal =
+    hull(Circle(5)
+           .move(20),
+         Circle(2)
+           .move(10));
                    
-const angles = (n) => numbers({ to: 360, by: 360 / n }); 
+const angles = (n, op) => numbers({ to: 360, by: 360 / n }, op); 
 
 const flower = ({ n = 12 } = {}) =>
-  assemble(...angles(n).map(angle => petal.rotateZ(angle).op(pick)),
-           circle(9).op(pick));
+    assemble(
+        ...angles(n, angle => Petal
+                                .rotateZ(angle)
+                                .op(pick)),
+        Circle(9)
+          .op(pick));
            
-const wreathe = ({ n = 6 } = {}) =>
-  assemble(...numbers({ from: 0, to: 360, by: 360 * 2 / n })
-                .map(angle => flower().translate(30).rotateZ(angle)),
-           ...numbers({ from: 360 / n, to: 360, by: 360 * 2 / n })
-                .map(angle => flower().translate(30).rotateZ(angle))
-                );
+const Wreathe = ({ n = 6 } = {}) =>
+    assemble(...numbers({ from: 0, to: 360, by: 360 * 2 / n },
+                        angle => flower().translate(30).rotateZ(angle)),
+             ...numbers({ from: 360 / n, to: 360, by: 360 * 2 / n },
+                        angle => flower().translate(30).rotateZ(angle)));
 
-const w = wreathe();
+const w = Wreathe();
 
-assemble(w.outline(),
-         w.extrude(10).above());
+assemble(
+    w.outline(),
+    w.extrude(10)
+     .above());
 ```
