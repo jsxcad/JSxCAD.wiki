@@ -1,3 +1,4 @@
+[Open #plan](https://jsxcad.js.org/preAlpha/#plan@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Plan.md)
 ```
 const a = [10, 10, 0];
 const b = [5, 12, 0];
