@@ -2,17 +2,15 @@
 ```
 const tree = assemble()
                .above(minkowski(Cube(), Sphere())
-                        .color('lightgreen')
-                        .material('paper')
+                        .material('leaves')
                         .as('leaves'))
                .above(Cylinder(0.4, 2)
-                        .color('brown')
-                        .material('paper'))
+                        .material('wood'))
                .above();
 
 const grass = Cube(10, 10, 1)
                 .color('lightgreen')
-                .material('paper')
+                .material('grass')
                 .below();
                 
 const field = Cube(10, 10, 2)
@@ -23,7 +21,7 @@ const field = Cube(10, 10, 2)
 
 const water = Cube(10, 10, 0.5)
                 .color('blue')
-                .material('metal')
+                .material('water')
                 .below()
                 .move(0, 0, -0.5);
 
@@ -40,8 +38,7 @@ const mountain = () => hull(Square(10),
                             Point(Math.random() * 10 - 5,
                                   Math.random() * 10 - 5,
                                   Math.random() * 10))
-                          .material('paper')
-                          .color('gray')
+                          .material('rock')
                           .above()
                           .move(0, 0, -1);
                 
@@ -51,11 +48,9 @@ const house = assemble()
                          .extrude(3)
                          .rotateY(-90)
                          .center()
-                         .color('red')
-                         .material('paper'))
+                         .material('wood'))
                 .above(Cube(3, 3, 2)
-                         .color('brown')
-                         .material('paper'))
+                         .material('brick'))
                 .above();
 
 const cloud = Sphere(5)
@@ -97,7 +92,7 @@ const tile = () => {
   return assemble(base, feature, skyFeature);
 }
                                   
-assemble(...numbers({ to: 100 })
-              .map(n => [Math.floor(n / 10), n % 10])
+assemble(...numbers({ to: 20 * 20 })
+              .map(n => [Math.floor(n / 20), n % 20])
               .map(([x, y]) => tile().move(x * 10, y * 10)));
 ```
