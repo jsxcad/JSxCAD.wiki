@@ -14,7 +14,7 @@ const design =
           .extrude(1)
           .center()
           .below()
-          .material('sheet-metal')
+          .material('steel')
           .as('inlay'));
 
 return design;
