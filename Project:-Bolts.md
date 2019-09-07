@@ -1,3 +1,4 @@
+[Open #bolts](https://jsxcad.js.org/preAlpha/#bolts@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Bolts.md)
 ```
 const board =
     Cube(80, 80, 8)
