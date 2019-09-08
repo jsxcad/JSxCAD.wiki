@@ -1,3 +1,4 @@
+[Open #nailed-box](https://jsxcad.js.org/preAlpha/#nailed-box@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Nailed-Box.md)
 ```
 const Wall = () => {
   const offset = 47.6;
