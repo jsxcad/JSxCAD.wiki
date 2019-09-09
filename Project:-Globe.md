@@ -1,3 +1,4 @@
+[Open #globe](https://jsxcad.js.org/preAlpha/#globe@https://raw.githubusercontent.com/wiki/jsxcad/JSxCAD/Project:-Globe.md)
 ```
 const circleFn = (value) => [sin(value * -360), cos(value * -360)];
 
