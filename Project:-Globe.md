@@ -51,8 +51,6 @@ log(`S: ${S}`);
 const S0 = [S[0], S[1], -1];
 const S1 = [S[0], S[1], -2];
 
-log(`S0: ${JSON.stringify(S0)}`);
-
 const design = assemble(
          bracket,
          Cylinder
@@ -68,5 +66,10 @@ const design = assemble(
   .scale(5);
   
 await design.keep('bearing', 'horn', 'base')
+            .writeStl('stand.stl');
+            
+await design.keep('globe', 'axle')
             .writeStl('globe.stl');
+            
+return design;
 ```
