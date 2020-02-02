@@ -13,3 +13,5 @@
 * [Plans](https://observablehq.com/@pentacular/jsxcad-plans)
 
 * [Shapes](https://observablehq.com/@pentacular/jsxcad-shapes)
+
+* [Shell](https://observablehq.com/@pentacular/jsxcad-shell)
