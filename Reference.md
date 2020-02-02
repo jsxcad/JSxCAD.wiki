@@ -14,7 +14,7 @@
 
 * [Shape](https://observablehq.com/@pentacular/jsxcad-shape)
 
-* [Shapes](https://observablehq.com/@pentacular/jsxcad-shapes)
+ * [General Shape Operations](https://observablehq.com/@pentacular/jsxcad-general-shape-operations)
 
 * [Shell](https://observablehq.com/@pentacular/jsxcad-shell)
 
