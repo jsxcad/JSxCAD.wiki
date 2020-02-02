@@ -8,4 +8,8 @@
 
 [Items](https://observablehq.com/@pentacular/jsxcad-items)
 
+[Lego](https://observablehq.com/@pentacular/jsxcad-lego)
+
+[Plans](https://observablehq.com/@pentacular/jsxcad-plans)
+
 [Shapes](https://observablehq.com/@pentacular/jsxcad-shapes)
