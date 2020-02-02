@@ -15,3 +15,5 @@
 * [Shapes](https://observablehq.com/@pentacular/jsxcad-shapes)
 
 * [Shell](https://observablehq.com/@pentacular/jsxcad-shell)
+
+* [Units](https://observablehq.com/@pentacular/jsxcad-units)
