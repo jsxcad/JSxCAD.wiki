@@ -1,15 +1,15 @@
 # JSxCAD Reference
 
-[Connectors](https://observablehq.com/@pentacular/connectors)
+* [Connectors](https://observablehq.com/@pentacular/connectors)
 
-[Deformations](https://observablehq.com/@pentacular/jsxcad-deformations)
+* [Deformations](https://observablehq.com/@pentacular/jsxcad-deformations)
 
-[Extrusions](https://observablehq.com/@pentacular/jsxcad-extrusions)
+* [Extrusions](https://observablehq.com/@pentacular/jsxcad-extrusions)
 
-[Items](https://observablehq.com/@pentacular/jsxcad-items)
+* [Items](https://observablehq.com/@pentacular/jsxcad-items)
 
-[Lego](https://observablehq.com/@pentacular/jsxcad-lego)
+* [Lego](https://observablehq.com/@pentacular/jsxcad-lego)
 
-[Plans](https://observablehq.com/@pentacular/jsxcad-plans)
+* [Plans](https://observablehq.com/@pentacular/jsxcad-plans)
 
-[Shapes](https://observablehq.com/@pentacular/jsxcad-shapes)
+* [Shapes](https://observablehq.com/@pentacular/jsxcad-shapes)
