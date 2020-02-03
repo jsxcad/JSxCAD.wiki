@@ -6,6 +6,8 @@
 
     * [Connectors](https://observablehq.com/@pentacular/connectors)
 
+    * [Fonts](https://observablehq.com/@pentacular/jsxcad-fonts)
+
     * [Items](https://observablehq.com/@pentacular/jsxcad-items)
 
     * [Plans](https://observablehq.com/@pentacular/jsxcad-plans)
