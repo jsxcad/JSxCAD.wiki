@@ -26,4 +26,16 @@
 
 * [Units](https://observablehq.com/@pentacular/jsxcad-units)
 
-* [Lego](https://observablehq.com/@pentacular/jsxcad-lego)
+* Miscellany and Examples
+
+    * [Threads](https://observablehq.com/@pentacular/jsxcad-threads)
+
+    * [Servos](https://observablehq.com/@pentacular/jsxcad-sg90-servo-and-accessories)
+
+    * [Gears](https://observablehq.com/@pentacular/jsxcad-gears)
+
+    * [Wemos](https://observablehq.com/@pentacular/wemos-d1-mini-esp8266)
+
+    * [Flatpack Bear](https://observablehq.com/@pentacular/flatpack-bear)
+
+    * [Lego](https://observablehq.com/@pentacular/jsxcad-lego)
