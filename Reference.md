@@ -22,6 +22,8 @@
 
     * [Extrusions](https://observablehq.com/@pentacular/jsxcad-extrusions)
 
+    * [Output](https://observablehq.com/@pentacular/jsxcad-output)
+
     * [Shell](https://observablehq.com/@pentacular/jsxcad-shell)
 
 * [Units](https://observablehq.com/@pentacular/jsxcad-units)
